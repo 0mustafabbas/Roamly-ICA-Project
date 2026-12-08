@@ -1,0 +1,140 @@
+
+/* ===== Whole page ===== */
+body {
+  margin: 0;
+  font-family: sans-serif;
+  color: #12303A;
+  background-color: #F4F8F8;
+}
+
+a {
+  color: #12303A;
+  text-decoration: none;
+}
+
+/* The phone-width column in the middle of the screen */
+.app {
+  width: 390px;
+  margin: 0 auto;
+  background-color: white;
+}
+
+/* ===== Header ===== */
+.site-header {
+  display: flex;
+  padding: 16px;
+  background-color: #E6F4F4;
+  border-bottom: 2px solid #6F9CA2;
+}
+
+.header-side {
+  width: 32px;
+  font-size: 20px;
+}
+
+.header-title {
+  flex: 1;
+  margin: 0;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* ===== Page content ===== */
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+}
+
+/* ===== Bottom nav ===== */
+.tab-bar {
+  display: flex;
+  background-color: #E6F4F4;
+  border-top: 2px solid #6F9CA2;
+}
+
+.tab-bar a {
+  flex: 1;
+  padding: 10px 0;
+  font-size: 13px;
+  text-align: center;
+}
+
+.active {
+  color: #0B6E6E;
+  font-weight: bold;
+}
+
+/* ===== Text ===== */
+.section-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.muted {
+  margin: 0;
+  font-size: 13px;
+  color: #4A6168;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background-color: #0B6E6E;
+  color: white;
+  font-size: 15px;
+}
+
+.btn-outline {
+  padding: 12px;
+  border: 2px solid #0B6E6E;
+  border-radius: 12px;
+  background-color: white;
+  color: #0B6E6E;
+  font-size: 15px;
+}
+
+/* ===== Inputs ===== */
+.input {
+  padding: 12px;
+  border: 2px solid #6F9CA2;
+  border-radius: 12px;
+  font-size: 15px;
+}
+
+/* ===== Cards ===== */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px;
+  border: 2px solid #6F9CA2;
+  border-radius: 12px;
+}
+
+.card-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.photo {
+  height: 110px;
+  border-radius: 12px;
+  background-color: #D6EBEC;
+}
+
+/* ===== Layout ===== */
+.row {
+  display: flex;
+  gap: 12px;
+}
+
+/* ===== Show / hide with JavaScript ===== */
+.hidden {
+  display: none;
+}
