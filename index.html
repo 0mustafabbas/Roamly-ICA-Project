@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Roamly | Home</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <div class="app">
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+      <div class="header-side"></div>
+      <h1 class="header-title">Roamly</h1>
+      <a href="profile.html" class="header-side">👤</a>
+    </header>
+    <!-- ===== END HEADER ===== -->
+
+    <main class="page">
+
+      <!-- Search bar: opens Choose Destination -->
+      <a href="choose-destination.html" class="home-search">🔍 Where to?</a>
+
+      <!-- Feature shortcuts -->
+      <div class="row">
+        <a href="transport.html" class="card home-grow">
+          <p class="card-title">🚆 Transport</p>
+          <p class="muted">Routes and stations</p>
+        </a>
+        <a href="food.html" class="card home-grow">
+          <p class="card-title">🍽️ Food</p>
+          <p class="muted">Restaurants nearby</p>
+        </a>
+      </div>
+
+      <!-- My trips -->
+      <section class="home-section">
+        <div class="row">
+          <h2 class="section-title home-grow">My trips</h2>
+          <a href="my-trips.html" class="muted">See all</a>
+        </div>
+        <div class="row">
+          <a href="trip-overview.html" class="home-trip">
+            <div class="photo"></div>
+            <p class="card-title">Paris trip</p>
+            <p class="muted">Jul 2 – Jul 26 · $1,200</p>
+          </a>
+          <div class="home-trip">
+            <div class="photo"></div>
+            <p class="card-title">Destination</p>
+            <p class="muted">Dates · Budget</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Try something new -->
+      <section class="home-section">
+        <h2 class="section-title">Try something new</h2>
+        <div class="row">
+          <div class="home-trip">
+            <div class="photo"></div>
+            <p class="card-title">Destination name</p>
+            <p class="muted">-- km away</p>
+          </div>
+          <div class="home-trip">
+            <div class="photo"></div>
+            <p class="card-title">Destination name</p>
+            <p class="muted">-- km away</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ===== BOTTOM NAV ===== -->
+    <footer class="tab-bar">
+      <a href="index.html" class="active">🏠<br>Home</a>
+      <a href="my-trips.html">🧳<br>Trips</a>
+      <a href="itinerary.html">🗓️<br>Itinerary</a>
+      <a href="profile.html">👤<br>Profile</a>
+    </footer>
+    <!-- ===== END BOTTOM NAV ===== -->
+
+  </div>
+  <script src="js/index.js"></script>
+</body>
+</html>
