@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Roamly | Calculator Step 2</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/calculator-step1.css">
+  <link rel="stylesheet" href="css/calculator-step2.css">
+</head>
+<body>
+  <div class="app">
+
+    <!-- ===== HEADER: copy exactly, change only the title ===== -->
+    <header class="site-header">
+      <a href="calculator-step1.html" class="header-side">←</a>
+      <h1 class="header-title">Trip Calculator</h1>
+      <a href="profile.html" class="header-side">👤</a>
+    </header>
+    <!-- ===== END HEADER ===== -->
+
+    <main class="page">
+
+      <!-- ========== STEP 2: ACTIVITIES ========== -->
+      <section id="calc-step2" class="calc-step">
+
+        <!-- Progress -->
+        <p class="calc-step-label">Step 2 of 3</p>
+        <div class="row">
+          <div class="calc-bar calc-bar-done"></div>
+          <div class="calc-bar calc-bar-done"></div>
+          <div class="calc-bar"></div>
+        </div>
+
+        <h2 class="section-title">Activities</h2>
+
+        <!-- Activity name -->
+        <div class="calc-field">
+          <p class="calc-label">Activity Name</p>
+          <input id="calc-activity-name" class="input calc-select" type="text" placeholder="e.g. Seine river cruise">
+        </div>
+
+        <!-- Day + estimated cost, side by side -->
+        <div class="row">
+          <div class="calc-field calc2-grow">
+            <p class="calc-label">Day</p>
+            <input id="calc-activity-day" class="input calc-select calc2-small" type="number" placeholder="1">
+          </div>
+          <div class="calc-field calc2-grow">
+            <p class="calc-label">Estimated cost ($)</p>
+            <input id="calc-activity-cost" class="input calc-select calc2-small" type="number" placeholder="0.00">
+          </div>
+        </div>
+
+        <!-- Notes -->
+        <div class="calc-field">
+          <p class="calc-label">Notes</p>
+          <input id="calc-activity-notes" class="input calc-select" type="text" placeholder="Notes...">
+        </div>
+
+        <p id="calc-activity-error" class="calc-error hidden">Error: name required, cost must be above 0</p>
+
+        <button id="calc-add-activity" class="btn-outline">+ Add Activity</button>
+
+        <!-- The scrollable list of added activities: starts empty,
+             JavaScript adds an item each time "+ Add Activity" works -->
+        <div id="calc-activity-list" class="calc2-list"></div>
+
+        <!-- Total -->
+        <div class="row">
+          <p class="calc2-grow calc2-total-label">Total cost of activities</p>
+          <p id="calc-activity-total" class="calc2-price">$0</p>
+        </div>
+
+        <button id="calc-to-step3" class="btn">Continue to total estimate</button>
+
+      </section>
+      <!-- ========== END STEP 2 ========== -->
+
+    </main>
+
+  </div>
+  <script src="js/calculator-step2.js"></script>
+</body>
+</html>

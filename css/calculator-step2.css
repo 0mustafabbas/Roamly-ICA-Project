@@ -1,0 +1,54 @@
+/* ===== CALCULATOR STEP 2 STYLES (Mustafa) =====
+   The progress bar, labels, fields and errors come from
+   calculator-step1.css, which this page also links. */
+
+/* Makes an item take up the free space in a row */
+.calc2-grow {
+  flex: 1;
+}
+
+/* The list of added activities: a fixed height that scrolls.
+   overflow-y is not in our slides: it adds a scrollbar
+   when the items are taller than the box. */
+.calc2-list {
+  height: 150px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* One activity in the list */
+.calc2-item {
+  display: flex;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 2px solid #6F9CA2;
+  border-radius: 10px;
+}
+
+/* "$35", and the total */
+.calc2-price {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* The small "Remove" button */
+.calc2-remove {
+  border: none;
+  background-color: white;
+  color: #4A6168;
+  font-size: 13px;
+}
+
+/* "Total cost of activities" */
+.calc2-total-label {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* The Day and Cost boxes: a fixed width so the two fit side by side */
+.calc2-small {
+  width: 130px;
+}

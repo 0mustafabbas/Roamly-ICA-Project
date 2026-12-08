@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Roamly | Calculator Step 3</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/calculator-step1.css">
+  <link rel="stylesheet" href="css/calculator-step3.css">
+</head>
+<body>
+  <div class="app">
+
+    <!-- ===== HEADER: copy exactly, change only the title ===== -->
+    <header class="site-header">
+      <a href="calculator-step2.html" class="header-side">←</a>
+      <h1 class="header-title">Trip Calculator</h1>
+      <a href="profile.html" class="header-side">👤</a>
+    </header>
+    <!-- ===== END HEADER ===== -->
+
+    <main class="page">
+
+      <!-- ========== STEP 3: TOTAL ESTIMATE ========== -->
+      <section id="calc-step3" class="calc-step">
+
+        <!-- Progress -->
+        <p class="calc-step-label">Step 3 of 3</p>
+        <div class="row">
+          <div class="calc-bar calc-bar-done"></div>
+          <div class="calc-bar calc-bar-done"></div>
+          <div class="calc-bar calc-bar-done"></div>
+        </div>
+
+        <h2 class="section-title">Total Estimate</h2>
+        <p id="calc-summary" class="muted">Paris · July 2026 · 2 travelers · 5 nights · Budget</p>
+
+        <!-- Cost breakdown -->
+        <div class="calc3-table">
+          <div class="row calc3-line">
+            <p class="calc3-name">Flight Total</p>
+            <p id="calc-flight" class="calc3-amount">$2,300</p>
+          </div>
+          <div class="row calc3-line">
+            <p class="calc3-name">Accommodation</p>
+            <p id="calc-hotel" class="calc3-amount">$900</p>
+          </div>
+          <div class="row calc3-line">
+            <p class="calc3-name">Transportation</p>
+            <p id="calc-transport" class="calc3-amount">$400</p>
+          </div>
+          <div class="row calc3-line">
+            <p class="calc3-name">Food</p>
+            <p id="calc-food" class="calc3-amount">$350</p>
+          </div>
+          <div class="row calc3-line calc3-last">
+            <p class="calc3-name">Activities</p>
+            <p id="calc-activities" class="calc3-amount">$358</p>
+          </div>
+        </div>
+
+        <!-- Big total -->
+        <div class="calc3-total-box">
+          <p class="calc3-total-label">Total estimated cost</p>
+          <p id="calc-total" class="calc3-total">$4,308</p>
+        </div>
+
+        <p id="calc-destination-error" class="calc-error hidden">Unsupported or empty destination: please choose a valid destination</p>
+
+        <!-- Set budget -->
+        <div class="row">
+          <input id="calc-budget" class="input calc-select calc3-grow" type="number" placeholder="Set budget ($)">
+          <button id="calc-budget-confirm" class="btn">Confirm</button>
+        </div>
+
+        <button id="calc-to-budget" class="btn">Continue to budget</button>
+
+      </section>
+      <!-- ========== END STEP 3 ========== -->
+
+    </main>
+
+  </div>
+  <script src="js/calculator-step3.js"></script>
+</body>
+</html>

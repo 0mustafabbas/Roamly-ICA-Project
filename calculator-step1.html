@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Roamly | Calculator Step 1</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/calculator-step1.css">
+</head>
+<body>
+  <div class="app">
+
+    <!-- ===== HEADER: copy exactly, change only the title ===== -->
+    <header class="site-header">
+      <a href="choose-destination.html" class="header-side">←</a>
+      <h1 class="header-title">Trip Calculator</h1>
+      <a href="profile.html" class="header-side">👤</a>
+    </header>
+    <!-- ===== END HEADER ===== -->
+
+    <main class="page">
+
+      <!-- ========== STEP 1: TRIP DETAILS ========== -->
+      <section id="calc-step1" class="calc-step">
+
+        <!-- Progress -->
+        <p class="calc-step-label">Step 1 of 3</p>
+        <div class="row">
+          <div class="calc-bar calc-bar-done"></div>
+          <div class="calc-bar"></div>
+          <div class="calc-bar"></div>
+        </div>
+
+        <h2 class="section-title">Trip Details</h2>
+
+        <!-- Destination -->
+        <div class="calc-field">
+          <p class="calc-label">Destination</p>
+          <select id="calc-destination" class="input calc-select">
+            <option value="">Choose a destination</option>
+            <option value="Paris">Paris</option>
+            <option value="Greece">Greece</option>
+            <option value="Cairo">Cairo</option>
+            <option value="Tokyo">Tokyo</option>
+            <option value="Istanbul">Istanbul</option>
+            <option value="Oslo">Oslo</option>
+          </select>
+        </div>
+
+        <!-- Travel month -->
+        <div class="calc-field">
+          <p class="calc-label">Travel Month</p>
+          <select id="calc-month" class="input calc-select">
+            <option value="January 2026">January 2026</option>
+            <option value="February 2026">February 2026</option>
+            <option value="March 2026">March 2026</option>
+            <option value="April 2026">April 2026</option>
+            <option value="May 2026">May 2026</option>
+            <option value="June 2026">June 2026</option>
+            <option value="July 2026">July 2026</option>
+            <option value="August 2026">August 2026</option>
+            <option value="September 2026">September 2026</option>
+            <option value="October 2026">October 2026</option>
+            <option value="November 2026">November 2026</option>
+            <option value="December 2026">December 2026</option>
+          </select>
+        </div>
+
+        <!-- Number of travelers -->
+        <div class="calc-field">
+          <p class="calc-label">Number of Travelers</p>
+          <div class="row">
+            <button id="calc-travelers-minus" class="calc-count-btn">−</button>
+            <p id="calc-travelers" class="calc-count">0</p>
+            <button id="calc-travelers-plus" class="calc-count-btn">+</button>
+          </div>
+          <p id="calc-travelers-error" class="calc-error hidden">Error: at least 1 traveler required</p>
+        </div>
+
+        <!-- Nights stay -->
+        <div class="calc-field">
+          <p class="calc-label">Nights Stay</p>
+          <div class="row">
+            <button id="calc-nights-minus" class="calc-count-btn">−</button>
+            <p id="calc-nights" class="calc-count">0</p>
+            <button id="calc-nights-plus" class="calc-count-btn">+</button>
+          </div>
+          <p id="calc-nights-error" class="calc-error hidden">Error: at least 1 night required</p>
+        </div>
+
+        <!-- Accommodation style -->
+        <div class="calc-field">
+          <p class="calc-label">Accommodation Style</p>
+          <div class="calc-option">
+            <input type="radio" name="calc-style" class="calc-style-radio" value="Budget" checked> Budget
+          </div>
+          <div class="calc-option">
+            <input type="radio" name="calc-style" class="calc-style-radio" value="Mid-range"> Mid-range
+          </div>
+          <div class="calc-option">
+            <input type="radio" name="calc-style" class="calc-style-radio" value="Luxury"> Luxury
+          </div>
+        </div>
+
+        <button id="calc-to-step2" class="btn">Continue to activities</button>
+
+      </section>
+      <!-- ========== END STEP 1 ========== -->
+
+    </main>
+
+  </div>
+  <script src="js/calculator-step1.js"></script>
+</body>
+</html>
