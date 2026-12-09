@@ -1,4 +1,3 @@
-
 /* ===== Whole page ===== */
 body {
   margin: 0;
@@ -15,8 +14,11 @@ a {
 /* The phone-width column in the middle of the screen */
 .app {
   width: 390px;
+  min-height: 100vh;   /* at least the screen's height: keeps the nav at the bottom */
   margin: 0 auto;
   background-color: white;
+  display: flex;
+  flex-direction: column;
 }
 
 /* ===== Header ===== */
@@ -41,6 +43,7 @@ a {
 
 /* ===== Page content ===== */
 .page {
+  flex: 1;   /* the content fills the space between header and nav */
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -135,6 +138,88 @@ a {
 }
 
 /* ===== Show / hide with JavaScript ===== */
+/* !important (not in our slides) makes this win over any page's own
+   "display: flex", so .hidden always hides */
 .hidden {
-  display: none;
+  display: none !important;
+}
+
+/* =========================================================
+   ADDED BY THE LEADER: classes many pages use
+   ========================================================= */
+
+/* Makes an item take up the free space in a row */
+.grow {
+  flex: 1;
+}
+
+/* Red error messages (start hidden, JavaScript shows them) */
+.error {
+  margin: 0;
+  font-size: 13px;
+  color: #C62828;
+}
+
+/* Green success messages */
+.success {
+  margin: 0;
+  font-size: 13px;
+  color: #0B6E6E;
+}
+
+/* A label above a field */
+.label {
+  margin: 0;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/* A box with lines inside it: a name on the left, a value on the right */
+.list-box {
+  padding: 0 14px;
+  border: 2px solid #6F9CA2;
+  border-radius: 12px;
+}
+
+.list-row {
+  display: flex;
+  gap: 8px;
+  padding: 12px 0;
+  border-bottom: 1px solid #D6EBEC;
+}
+
+.list-row-last {
+  border-bottom: none;
+}
+
+/* Small rounded filter buttons */
+.chip {
+  padding: 6px 12px;
+  border: 2px solid #6F9CA2;
+  border-radius: 16px;
+  background-color: white;
+  color: #12303A;
+  font-size: 13px;
+}
+
+.chip-selected {
+  border: 2px solid #0B6E6E;
+  background-color: #0B6E6E;
+  color: white;
+}
+
+/* A map from OpenStreetMap */
+.map-frame {
+  width: 100%;
+  height: 220px;
+  border: 2px solid #6F9CA2;
+  border-radius: 12px;
+}
+
+/* A destination "photo": a big emoji in the grey box */
+.photo-emoji {
+  font-size: 44px;
+  text-align: center;
+  padding-top: 26px;
+  height: 84px;
 }

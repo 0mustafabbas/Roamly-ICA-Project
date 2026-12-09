@@ -34,41 +34,33 @@
         </a>
       </div>
 
-      <!-- My trips -->
+      <!-- Choose a destination -->
       <section class="home-section">
         <div class="row">
-          <h2 class="section-title home-grow">My trips</h2>
-          <a href="my-trips.html" class="muted">See all</a>
+          <h2 class="section-title home-grow">Choose a Destination</h2>
+          <a href="choose-destination.html" class="muted">See all</a>
         </div>
         <div class="row">
-          <a href="trip-overview.html" class="home-trip">
-            <div class="photo"></div>
-            <p class="card-title">Paris trip</p>
-            <p class="muted">Jul 2 – Jul 26 · $1,200</p>
+          <a href="choose-destination.html?search=Paris" class="home-trip">
+            <div class="photo photo-emoji">🗼</div>
+            <p class="card-title">Paris</p>
+            <p class="muted">France</p>
           </a>
-          <div class="home-trip">
-            <div class="photo"></div>
-            <p class="card-title">Destination</p>
-            <p class="muted">Dates · Budget</p>
-          </div>
+          <a href="choose-destination.html?search=Tokyo" class="home-trip">
+            <div class="photo photo-emoji">🗾</div>
+            <p class="card-title">Tokyo</p>
+            <p class="muted">Japan</p>
+          </a>
         </div>
       </section>
 
-      <!-- Try something new -->
+      <!-- My trips: filled in by js/index.js from the saved trips -->
       <section class="home-section">
-        <h2 class="section-title">Try something new</h2>
         <div class="row">
-          <div class="home-trip">
-            <div class="photo"></div>
-            <p class="card-title">Destination name</p>
-            <p class="muted">-- km away</p>
-          </div>
-          <div class="home-trip">
-            <div class="photo"></div>
-            <p class="card-title">Destination name</p>
-            <p class="muted">-- km away</p>
-          </div>
+          <h2 class="section-title home-grow">My Trips</h2>
+          <a href="my-trips.html" class="muted">See all</a>
         </div>
+        <div id="home-trips" class="row"></div>
       </section>
 
     </main>
@@ -76,13 +68,14 @@
     <!-- ===== BOTTOM NAV ===== -->
     <footer class="tab-bar">
       <a href="index.html" class="active">🏠<br>Home</a>
-      <a href="my-trips.html">🧳<br>Trips</a>
+      <a href="my-trips.html">🧳<br>My Trips</a>
       <a href="itinerary.html">🗓️<br>Itinerary</a>
       <a href="profile.html">👤<br>Profile</a>
     </footer>
     <!-- ===== END BOTTOM NAV ===== -->
 
   </div>
+  <script src="js/shared.js"></script>
   <script src="js/index.js"></script>
 </body>
 </html>

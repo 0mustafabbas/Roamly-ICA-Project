@@ -106,6 +106,10 @@ continueBtn.addEventListener("click", function () {
     total = total + activity.cost;
   });
 
+  // Remember the list of activities, so the saved trip's itinerary can show them
+  // (localStorage keeps text between pages: not in our lectures)
+  localStorage.setItem("roamlyDraftActivities", JSON.stringify(activities));
+
   // Keep step 1's answers (they are in this page's address), add the total
   let answers = window.location.search;
   if (answers === "") {

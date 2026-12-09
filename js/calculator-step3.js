@@ -138,6 +138,24 @@ confirmBtn.addEventListener("click", function () {
 
 // ---------- 8. Continue to budget ----------
 continueBtn.addEventListener("click", function () {
-  // Opens the budget page with the total and the budget in the address
-  window.location.href = "track-budget.html?total=" + total + "&budget=" + budget;
+  // No valid destination: stay here and show the error
+  if (validDestination === false) {
+    destinationError.classList.remove("hidden");
+    return;
+  }
+
+  // A budget typed but not confirmed still counts
+  if (Number(budgetInput.value) > 0) {
+    budget = Number(budgetInput.value);
+  }
+
+  // Open Track Budget, carrying steps 1-2 (already in this page's address)
+  // plus every cost, the total and the budget
+  window.location.href = "track-budget.html" + window.location.search +
+    "&flight=" + flightTotal +
+    "&hotel=" + hotelTotal +
+    "&transport=" + transportTotal +
+    "&food=" + foodTotal +
+    "&total=" + total +
+    "&budget=" + budget;
 });
