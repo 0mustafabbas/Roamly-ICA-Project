@@ -9,20 +9,17 @@
 <body>
   <div class="app">
 
-    <!-- ===== HEADER: copy exactly, change only the title ===== -->
+    
     <header class="site-header">
       <a href="choose-destination.html" class="header-side">←</a>
       <h1 class="header-title">Trip Calculator</h1>
       <a href="profile.html" class="header-side">👤</a>
     </header>
-    <!-- ===== END HEADER ===== -->
 
     <main class="page">
 
-      <!-- ========== STEP 1: TRIP DETAILS ========== -->
       <section id="calc-step1" class="calc-step">
 
-        <!-- Progress -->
         <p class="calc-step-label">Step 1 of 3</p>
         <div class="row">
           <div class="calc-bar calc-bar-done"></div>
@@ -32,7 +29,6 @@
 
         <h2 class="section-title">Trip Details</h2>
 
-        <!-- Destination -->
         <div class="calc-field">
           <p class="calc-label">Destination</p>
           <select id="calc-destination" class="input calc-select">
@@ -46,7 +42,6 @@
           </select>
         </div>
 
-        <!-- Travel month -->
         <div class="calc-field">
           <p class="calc-label">Travel Month</p>
           <select id="calc-month" class="input calc-select">
@@ -65,7 +60,6 @@
           </select>
         </div>
 
-        <!-- Number of travelers -->
         <div class="calc-field">
           <p class="calc-label">Number of Travelers</p>
           <div class="row">
@@ -76,7 +70,6 @@
           <p id="calc-travelers-error" class="calc-error hidden">Error: at least 1 traveler required</p>
         </div>
 
-        <!-- Nights stay -->
         <div class="calc-field">
           <p class="calc-label">Nights Stay</p>
           <div class="row">
@@ -87,7 +80,6 @@
           <p id="calc-nights-error" class="calc-error hidden">Error: at least 1 night required</p>
         </div>
 
-        <!-- Accommodation style -->
         <div class="calc-field">
           <p class="calc-label">Accommodation Style</p>
           <div class="calc-option">
@@ -104,7 +96,6 @@
         <button id="calc-to-step2" class="btn">Continue to activities</button>
 
       </section>
-      <!-- ========== END STEP 1 ========== -->
 
     </main>
 
