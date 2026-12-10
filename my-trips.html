@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Roamly | My Trips</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/my-trips.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="site-header">
+      <a href="index.html" class="header-side">←</a>
+      <h1 class="header-title">My Trips</h1>
+      <a href="profile.html" class="header-side">👤</a>
+    </header>
+
+    <main class="page">
+
+      <div id="trips-empty" class="card hidden">
+        <p class="card-title">No trips yet</p>
+        <p class="muted">Plan a trip and save its budget: it will appear here.</p>
+        <a href="choose-destination.html" class="btn trips-plan">Plan a trip</a>
+      </div>
+
+      <div id="trips-list" class="trips-list"></div>
+
+    </main>
+
+    <footer class="tab-bar">
+      <a href="index.html">🏠<br>Home</a>
+      <a href="my-trips.html" class="active">🧳<br>My Trips</a>
+      <a href="itinerary.html">🗓️<br>Itinerary</a>
+      <a href="profile.html">👤<br>Profile</a>
+    </footer>
+
+  </div>
+  <script src="js/shared.js"></script>
+  <script src="js/my-trips.js"></script>
+</body>
+</html>
