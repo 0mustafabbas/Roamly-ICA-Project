@@ -1,0 +1,40 @@
+.trips-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.trips-card {
+  display: flex;
+  gap: 12px;
+  padding: 10px;
+  border: 2px solid #6F9CA2;
+  border-radius: 12px;
+}
+
+.trips-photo {
+  width: 80px;
+  height: 52px;
+  padding-top: 18px;
+  border-radius: 10px;
+  background-color: #D6EBEC;
+  font-size: 30px;
+  text-align: center;
+}
+
+.trips-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.trips-price {
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.trips-plan {
+  text-align: center;
+}
