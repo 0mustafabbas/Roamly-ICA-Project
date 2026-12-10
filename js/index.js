@@ -1,12 +1,7 @@
-// ===== HOME PAGE (leader) =====
-// Shows the 2 most recent saved trips in the "My Trips" section.
-// getTrips() and destinationEmoji() come from js/shared.js
-
 const homeTrips = document.querySelector("#home-trips");
 const trips = getTrips();
 
 if (trips.length === 0) {
-  // No trips yet: one card that invites the user to plan one
   const empty = document.createElement("a");
   empty.href = "choose-destination.html";
   empty.classList.add("card", "home-grow");
@@ -23,7 +18,6 @@ if (trips.length === 0) {
   empty.appendChild(text);
   homeTrips.appendChild(empty);
 } else {
-  // The newest trips are at the end of the array: take the last 2, newest first
   const latest = trips.slice(-2).reverse();
 
   latest.forEach(function (trip) {
@@ -50,7 +44,6 @@ if (trips.length === 0) {
     homeTrips.appendChild(card);
   });
 
-  // Only one trip: an empty space keeps the card half-width
   if (latest.length === 1) {
     const spacer = document.createElement("div");
     spacer.classList.add("home-trip");
