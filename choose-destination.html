@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Roamly | Choose Destination</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/choose-destination.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="site-header">
+      <a href="index.html" class="header-side">←</a>
+      <h1 class="header-title">Choose Destination</h1>
+      <a href="profile.html" class="header-side">👤</a>
+    </header>
+
+    <main class="page">
+
+      <div class="row">
+        <input id="dest-search" class="input dest-search grow" type="text" placeholder="Search a city, e.g. Paris">
+        <button id="dest-search-btn" class="btn">Search</button>
+      </div>
+      <p id="dest-none" class="error hidden">No destinations found. Try Paris, Greece, Cairo, Tokyo, Istanbul or Oslo.</p>
+
+      <div class="dest-grid">
+
+        <div class="card dest-card">
+          <div class="photo photo-emoji">🗼</div>
+          <p class="card-title dest-name">Paris</p>
+          <a href="calculator-step1.html?destination=Paris" class="btn dest-select">Select</a>
+        </div>
+
+        <div class="card dest-card">
+          <div class="photo photo-emoji">🏛️</div>
+          <p class="card-title dest-name">Greece</p>
+          <a href="calculator-step1.html?destination=Greece" class="btn dest-select">Select</a>
+        </div>
+
+        <div class="card dest-card">
+          <div class="photo photo-emoji">🐪</div>
+          <p class="card-title dest-name">Cairo</p>
+          <a href="calculator-step1.html?destination=Cairo" class="btn dest-select">Select</a>
+        </div>
+
+        <div class="card dest-card">
+          <div class="photo photo-emoji">🗾</div>
+          <p class="card-title dest-name">Tokyo</p>
+          <a href="calculator-step1.html?destination=Tokyo" class="btn dest-select">Select</a>
+        </div>
+
+        <div class="card dest-card">
+          <div class="photo photo-emoji">🕌</div>
+          <p class="card-title dest-name">Istanbul</p>
+          <a href="calculator-step1.html?destination=Istanbul" class="btn dest-select">Select</a>
+        </div>
+
+        <div class="card dest-card">
+          <div class="photo photo-emoji">🏔️</div>
+          <p class="card-title dest-name">Oslo</p>
+          <a href="calculator-step1.html?destination=Oslo" class="btn dest-select">Select</a>
+        </div>
+
+      </div>
+
+    </main>
+
+    <footer class="tab-bar">
+      <a href="index.html">🏠<br>Home</a>
+      <a href="my-trips.html">🧳<br>My Trips</a>
+      <a href="itinerary.html">🗓️<br>Itinerary</a>
+      <a href="profile.html">👤<br>Profile</a>
+    </footer>
+
+  </div>
+  <script src="js/choose-destination.js"></script>
+</body>
+</html>
