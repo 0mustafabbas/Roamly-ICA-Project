@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Roamly | Itinerary</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/itinerary.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="site-header">
+      <a href="index.html" class="header-side">←</a>
+      <h1 class="header-title">Your Itinerary</h1>
+      <a href="profile.html" class="header-side">👤</a>
+    </header>
+
+    <main class="page">
+
+      <div id="itin-empty" class="card hidden">
+        <p class="card-title">No trips yet</p>
+        <p class="muted">Plan a trip first, then organize its days here.</p>
+        <a href="choose-destination.html" class="btn itin-center">Plan a trip</a>
+      </div>
+
+      <div id="itin-content" class="itin-content">
+
+        <select id="itin-trip" class="input itin-small"></select>
+
+        <div id="itin-days" class="itin-days"></div>
+
+        <div class="card">
+          <p id="itin-form-title" class="card-title">Add an activity</p>
+          <input id="itin-name" class="input itin-small" type="text" placeholder="Activity name, e.g. Louvre Museum">
+          <div class="row">
+            <select id="itin-day" class="input itin-small grow"></select>
+            <input id="itin-time" class="input itin-small grow" type="time">
+          </div>
+          <p id="itin-error" class="error hidden">Error: please enter a name and select a day</p>
+          <button id="itin-save" class="btn">+ Add Activity</button>
+          <button id="itin-cancel" class="btn-outline hidden">Cancel editing</button>
+        </div>
+
+      </div>
+
+    </main>
+
+    <footer class="tab-bar">
+      <a href="index.html">🏠<br>Home</a>
+      <a href="my-trips.html">🧳<br>My Trips</a>
+      <a href="itinerary.html" class="active">🗓️<br>Itinerary</a>
+      <a href="profile.html">👤<br>Profile</a>
+    </footer>
+
+  </div>
+  <script src="js/shared.js"></script>
+  <script src="js/itinerary.js"></script>
+</body>
+</html>
