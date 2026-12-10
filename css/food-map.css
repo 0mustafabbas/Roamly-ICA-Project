@@ -1,0 +1,14 @@
+.foodmap-name {
+  margin: 0;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.foodmap-km {
+  margin: 0;
+  font-size: 14px;
+}
+
+.foodmap-chosen .foodmap-name {
+  color: #0B6E6E;
+}

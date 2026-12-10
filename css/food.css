@@ -1,0 +1,87 @@
+.food-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.food-big-title {
+  margin: 0;
+  font-size: 24px;
+}
+
+.food-small {
+  padding: 10px 12px;
+  background-color: white;
+}
+
+.food-categories {
+  gap: 8px;
+}
+
+.food-small-btn {
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+.food-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.food-card {
+  display: flex;
+  gap: 12px;
+  padding: 10px;
+  border: 2px solid #6F9CA2;
+  border-radius: 12px;
+}
+
+.food-photo {
+  width: 70px;
+  height: 50px;
+  padding-top: 14px;
+  border-radius: 10px;
+  background-color: #D6EBEC;
+  font-size: 30px;
+  text-align: center;
+}
+
+.food-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.food-price-text {
+  margin: 0;
+  font-size: 13px;
+  font-weight: bold;
+  color: #0B6E6E;
+}
+
+.food-heart {
+  border: none;
+  background-color: white;
+  font-size: 20px;
+  color: #C62828;
+}
+
+.food-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 15px;
+}
+
+.food-link-btn {
+  border: none;
+  background-color: white;
+  color: #0B6E6E;
+  font-size: 14px;
+}
+
+.food-center {
+  text-align: center;
+}
