@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Roamly | Transportation Planner</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/transport.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="site-header">
+      <a href="index.html" class="header-side">←</a>
+      <h1 class="header-title">Transportation Planner</h1>
+      <a href="profile.html" class="header-side">👤</a>
+    </header>
+
+    <main class="page">
+
+      <div class="transport-field">
+        <p class="label">From</p>
+        <input id="transport-from" class="input" type="text" placeholder="Enter starting point, e.g. Paris">
+      </div>
+
+      <div class="transport-field">
+        <p class="label">To</p>
+        <input id="transport-to" class="input" type="text" placeholder="Enter destination, e.g. Lyon">
+      </div>
+
+      <p id="transport-error" class="error hidden">Error: Please complete both fields</p>
+
+      <button id="transport-find" class="btn">Find Transport</button>
+      <button id="transport-stations" class="btn-outline">Nearby stations</button>
+
+      <p class="muted">Nearby stations shows the stations around your destination ("To").</p>
+
+    </main>
+
+    <footer class="tab-bar">
+      <a href="index.html">🏠<br>Home</a>
+      <a href="my-trips.html">🧳<br>My Trips</a>
+      <a href="itinerary.html">🗓️<br>Itinerary</a>
+      <a href="profile.html">👤<br>Profile</a>
+    </footer>
+
+  </div>
+  <script src="js/transport.js"></script>
+</body>
+</html>

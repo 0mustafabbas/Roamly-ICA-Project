@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Roamly | Nearby Stations</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/nearby-stations.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="site-header">
+      <a href="transport.html" class="header-side">←</a>
+      <h1 class="header-title">Nearby Stations</h1>
+      <a href="profile.html" class="header-side">👤</a>
+    </header>
+
+    <main class="page">
+
+      <p id="stations-city" class="muted">Stations near the city centre</p>
+
+      <iframe id="stations-map" class="map-frame" title="Map of nearby stations"></iframe>
+
+      <p class="section-title">Closest to you</p>
+      <p id="stations-loading" class="muted">Looking for stations...</p>
+      <p id="stations-error" class="error hidden">We couldn't find stations for this place.</p>
+
+      <div id="stations-list" class="list-box hidden"></div>
+
+      <p class="muted">Tap a station to show it on the map.</p>
+
+    </main>
+
+    <footer class="tab-bar">
+      <a href="index.html">🏠<br>Home</a>
+      <a href="my-trips.html">🧳<br>My Trips</a>
+      <a href="itinerary.html">🗓️<br>Itinerary</a>
+      <a href="profile.html">👤<br>Profile</a>
+    </footer>
+
+  </div>
+  <script src="js/shared.js"></script>
+  <script src="js/nearby-stations.js"></script>
+</body>
+</html>

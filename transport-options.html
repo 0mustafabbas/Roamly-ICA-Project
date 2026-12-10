@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Roamly | Transportation Options</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/transport-options.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="site-header">
+      <a href="transport.html" class="header-side">←</a>
+      <h1 class="header-title">Transportation Options</h1>
+      <a href="profile.html" class="header-side">👤</a>
+    </header>
+
+    <main class="page">
+
+      <div class="options-route">
+        <p class="muted">Selected route</p>
+        <p id="options-route" class="options-route-text">From → To</p>
+        <p id="options-distance" class="muted">Finding the route...</p>
+      </div>
+
+      <p id="options-error" class="error hidden">We couldn't find one of these places. Check the spelling and try again.</p>
+
+      <div id="options-list" class="options-list"></div>
+
+      <button id="options-stations" class="btn-outline">View nearby stations</button>
+
+    </main>
+
+    <footer class="tab-bar">
+      <a href="index.html">🏠<br>Home</a>
+      <a href="my-trips.html">🧳<br>My Trips</a>
+      <a href="itinerary.html">🗓️<br>Itinerary</a>
+      <a href="profile.html">👤<br>Profile</a>
+    </footer>
+
+  </div>
+  <script src="js/shared.js"></script>
+  <script src="js/transport-options.js"></script>
+</body>
+</html>
