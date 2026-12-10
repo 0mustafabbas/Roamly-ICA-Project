@@ -1,0 +1,35 @@
+.share-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.share-input {
+  padding: 10px 12px;
+}
+
+.share-small-btn {
+  width: 110px;
+  padding: 10px;
+}
+
+.share-toggle-row {
+  padding: 10px 14px;
+  border: 2px solid #6F9CA2;
+  border-radius: 12px;
+}
+
+.share-text {
+  margin: 0;
+  font-size: 15px;
+}
+
+.share-amount {
+  margin: 0;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.share-done {
+  text-align: center;
+}

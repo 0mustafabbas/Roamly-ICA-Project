@@ -1,0 +1,30 @@
+.summary-content {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.summary-photo {
+  height: 94px;
+  font-size: 54px;
+}
+
+.summary-name {
+  flex: 1;
+  margin: 0;
+  font-size: 14px;
+}
+
+.summary-amount {
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.summary-bold {
+  font-weight: bold;
+}
+
+.summary-btn {
+  text-align: center;
+}
