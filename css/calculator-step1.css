@@ -1,20 +1,15 @@
-/* ===== CALCULATOR STEP 1 STYLES (Mustafa) ===== */
-
-/* The step: its parts stacked top to bottom */
 .calc-step {
   display: flex;
   flex-direction: column;
   gap: 14px;
 }
 
-/* "Step 1 of 3" */
 .calc-step-label {
   margin: 0;
   font-size: 14px;
   font-weight: bold;
 }
 
-/* The 3-part progress bar */
 .calc-bar {
   flex: 1;
   height: 6px;
@@ -26,7 +21,6 @@
   background-color: #0B6E6E;
 }
 
-/* A label with its field underneath */
 .calc-field {
   display: flex;
   flex-direction: column;
@@ -39,7 +33,6 @@
   font-weight: bold;
 }
 
-/* The − and + buttons */
 .calc-count-btn {
   width: 40px;
   padding: 6px;
@@ -49,7 +42,6 @@
   font-size: 18px;
 }
 
-/* The number between − and + */
 .calc-count {
   width: 48px;
   margin: 0;
@@ -60,19 +52,16 @@
   text-align: center;
 }
 
-/* Red error messages */
 .calc-error {
   margin: 0;
   font-size: 13px;
   color: #C62828;
 }
 
-/* One radio button row */
 .calc-option {
   font-size: 15px;
 }
 
-/* Shorter white dropdowns so the whole step fits on one screen */
 .calc-select {
   padding: 8px 12px;
   background-color: white;

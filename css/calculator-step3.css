@@ -1,26 +1,18 @@
-/* ===== CALCULATOR STEP 3 STYLES (Mustafa) =====
-   The progress bar, labels and errors come from
-   calculator-step1.css, which this page also links. */
-
-/* Makes an item take up the free space in a row */
 .calc3-grow {
   flex: 1;
 }
 
-/* The box around the cost breakdown */
 .calc3-table {
   padding: 0 14px;
   border: 2px solid #6F9CA2;
   border-radius: 12px;
 }
 
-/* One line: name on the left, amount on the right */
 .calc3-line {
   padding: 12px 0;
   border-bottom: 1px solid #D6EBEC;
 }
 
-/* The last line has no line under it */
 .calc3-last {
   border-bottom: none;
 }
@@ -37,7 +29,6 @@
   font-weight: bold;
 }
 
-/* The light teal box with the big total */
 .calc3-total-box {
   padding: 14px;
   border: 2px solid #0B6E6E;
