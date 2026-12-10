@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Roamly | Food</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/food.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="site-header">
+      <a href="index.html" class="header-side">←</a>
+      <h1 class="header-title">Food</h1>
+      <a href="profile.html" class="header-side">👤</a>
+    </header>
+
+    <main class="page">
+
+      <section id="food-main" class="food-section">
+
+        <h2 class="food-big-title">Find the best food nearby</h2>
+
+        <select id="food-city" class="input food-small">
+          <option value="Paris">📍 Paris</option>
+          <option value="Greece">📍 Greece (Athens)</option>
+          <option value="Cairo">📍 Cairo</option>
+          <option value="Tokyo">📍 Tokyo</option>
+          <option value="Istanbul">📍 Istanbul</option>
+          <option value="Oslo">📍 Oslo</option>
+        </select>
+        <input id="food-search" class="input food-small" type="text" placeholder="🔍 Search restaurants or cuisine">
+
+        <div class="row food-categories">
+          <button class="chip chip-selected food-category" value="All">All</button>
+          <button class="chip food-category" value="Local">Local food</button>
+          <button class="chip food-category" value="Cafe">Cafés</button>
+          <button class="chip food-category" value="Restaurant">Restaurants</button>
+        </div>
+
+        <div id="food-active" class="row food-categories"></div>
+
+        <div class="row">
+          <p id="food-count" class="muted grow">0 results</p>
+          <button id="food-open-filters" class="btn-outline food-small-btn">⚙ Filters</button>
+        </div>
+
+        <div id="food-list" class="food-list"></div>
+        <p id="food-none" class="muted hidden">No places match. Try fewer filters.</p>
+
+        <a id="food-map-link" href="food-map.html" class="btn food-center">🗺 View on map</a>
+
+      </section>
+
+      <section id="food-filters" class="food-section hidden">
+
+        <div class="row">
+          <h2 class="section-title grow">Filters</h2>
+          <button id="food-clear" class="food-link-btn">Clear all</button>
+        </div>
+
+        <p class="label">🍴 Cuisine type</p>
+        <div class="food-options">
+          <div><input type="checkbox" class="food-cuisine" value="Local"> Local cuisine</div>
+          <div><input type="checkbox" class="food-cuisine" value="Italian"> Italian</div>
+          <div><input type="checkbox" class="food-cuisine" value="Asian"> Asian</div>
+          <div><input type="checkbox" class="food-cuisine" value="Mediterranean"> Mediterranean</div>
+          <div><input type="checkbox" class="food-cuisine" value="Other"> Other</div>
+        </div>
+
+        <p class="label">💲 Price range (per person)</p>
+        <div class="row">
+          <button class="chip food-price grow" value="1">$<br>Budget</button>
+          <button class="chip food-price grow" value="2">$$<br>Moderate</button>
+          <button class="chip food-price grow" value="3">$$$<br>Premium</button>
+        </div>
+
+        <p class="label">📍 Distance</p>
+        <div class="food-options">
+          <div><input type="radio" name="food-distance" class="food-distance" value="0" checked> Any</div>
+          <div><input type="radio" name="food-distance" class="food-distance" value="1"> Within 1 km</div>
+          <div><input type="radio" name="food-distance" class="food-distance" value="3"> Within 3 km</div>
+          <div><input type="radio" name="food-distance" class="food-distance" value="5"> Within 5 km</div>
+        </div>
+
+        <button id="food-apply" class="btn">Apply Filters</button>
+
+      </section>
+
+    </main>
+
+  </div>
+  <script src="js/shared.js"></script>
+  <script src="js/food-data.js"></script>
+  <script src="js/food.js"></script>
+</body>
+</html>
