@@ -1,6 +1,3 @@
-// ===== CALCULATOR STEP 3 (Mustafa) =====
-
-// ---------- 1. Select the elements ----------
 const summaryText = document.querySelector("#calc-summary");
 const flightText = document.querySelector("#calc-flight");
 const hotelText = document.querySelector("#calc-hotel");
@@ -15,7 +12,6 @@ const confirmBtn = document.querySelector("#calc-budget-confirm");
 const budgetMessage = document.querySelector("#calc-budget-message");
 const continueBtn = document.querySelector("#calc-to-budget");
 
-// ---------- 2. Read the answers from steps 1 and 2 (in the address) ----------
 const address = new URLSearchParams(window.location.search);
 const destination = address.get("destination");
 const month = address.get("month");
@@ -24,11 +20,7 @@ const travelers = Number(address.get("travelers"));
 const nights = Number(address.get("nights"));
 const activities = Number(address.get("activities"));
 
-// ---------- 3. Our price data for each destination (in $) ----------
-// flight:    one return flight, per person
-// hotel:     one night, per person, Budget style
-// transport: getting around for the whole trip, per person
-// food:      food for the whole trip, per person
+
 let flight = 0;
 let hotel = 0;
 let transport = 0;
@@ -73,11 +65,9 @@ switch (destination) {
     food = 260;
     break;
   default:
-    // Empty or unknown destination
     validDestination = false;
 }
 
-// ---------- 4. Nicer hotels cost more ----------
 switch (style) {
   case "Mid-range":
     hotel = hotel * 2;
@@ -86,17 +76,14 @@ switch (style) {
     hotel = hotel * 4;
     break;
   default:
-    // Budget: keep the price as it is
 }
 
-// ---------- 5. Calculate each cost and the total ----------
 const flightTotal = flight * travelers;
 const hotelTotal = hotel * nights * travelers;
 const transportTotal = transport * travelers;
 const foodTotal = food * travelers;
 const total = flightTotal + hotelTotal + transportTotal + foodTotal + activities;
 
-// ---------- 6. Show them on the page ----------
 if (validDestination) {
   destinationError.classList.add("hidden");
 
@@ -108,7 +95,6 @@ if (validDestination) {
   activitiesText.textContent = `$${activities}`;
   totalText.textContent = `$${total}`;
 } else {
-  // No valid destination: show the error and no prices
   destinationError.classList.remove("hidden");
 
   summaryText.textContent = "No destination chosen";
@@ -120,7 +106,6 @@ if (validDestination) {
   totalText.textContent = "-";
 }
 
-// ---------- 7. Set budget + Confirm ----------
 let budget = 0;
 
 confirmBtn.addEventListener("click", function () {
@@ -136,7 +121,6 @@ confirmBtn.addEventListener("click", function () {
   }
 });
 
-// ---------- 8. Continue to budget ----------
 continueBtn.addEventListener("click", function () {
   // No valid destination: stay here and show the error
   if (validDestination === false) {
@@ -144,13 +128,10 @@ continueBtn.addEventListener("click", function () {
     return;
   }
 
-  // A budget typed but not confirmed still counts
   if (Number(budgetInput.value) > 0) {
     budget = Number(budgetInput.value);
   }
 
-  // Open Track Budget, carrying steps 1-2 (already in this page's address)
-  // plus every cost, the total and the budget
   window.location.href = "track-budget.html" + window.location.search +
     "&flight=" + flightTotal +
     "&hotel=" + hotelTotal +
