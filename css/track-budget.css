@@ -1,0 +1,51 @@
+.budget-total-box {
+  padding: 14px;
+  border: 2px solid #0B6E6E;
+  border-radius: 12px;
+  background-color: #E6F4F4;
+  text-align: center;
+}
+
+.budget-total-label {
+  margin: 0;
+  font-size: 15px;
+}
+
+.budget-total {
+  margin: 4px 0 0 0;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.budget-number {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.budget-used-card {
+  width: 90px;
+}
+
+.budget-bar {
+  height: 8px;
+  border-radius: 4px;
+  background-color: #D6EBEC;
+}
+
+.budget-bar-fill {
+  width: 0%;
+  height: 8px;
+  border-radius: 4px;
+  background-color: #0B6E6E;
+}
+
+.budget-over {
+  color: #C62828;
+}
+
+.budget-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
