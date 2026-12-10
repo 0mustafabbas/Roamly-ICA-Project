@@ -1,0 +1,14 @@
+.stations-name {
+  margin: 0;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.stations-km {
+  margin: 0;
+  font-size: 14px;
+}
+
+.stations-chosen .stations-name {
+  color: #0B6E6E;
+}
