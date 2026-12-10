@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Roamly | Track Budget</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/track-budget.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="site-header">
+      <a href="calculator-step3.html" id="budget-back" class="header-side">←</a>
+      <h1 class="header-title">Track Budget</h1>
+      <a href="profile.html" class="header-side">👤</a>
+    </header>
+
+    <main class="page">
+
+      <p id="budget-no-trip" class="error hidden">No trip calculated yet. <a href="choose-destination.html">Choose a destination</a> to start.</p>
+
+      <p id="budget-summary" class="muted">Paris · July 2026 · 2 travelers · 5 nights</p>
+
+      <div class="budget-total-box">
+        <p class="budget-total-label">Total Estimated Cost</p>
+        <p id="budget-total" class="budget-total">$0</p>
+      </div>
+
+      <div class="row">
+        <div class="card grow">
+          <p id="budget-remaining-label" class="muted">Remaining Budget</p>
+          <p id="budget-remaining" class="budget-number">$0</p>
+          <div class="budget-bar">
+            <div id="budget-bar-fill" class="budget-bar-fill"></div>
+          </div>
+        </div>
+        <div class="card budget-used-card">
+          <p class="muted">Budget Used</p>
+          <p id="budget-used" class="budget-number">0%</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="card grow">
+          <p class="muted">Transportation</p>
+          <p id="budget-transport" class="budget-number">$0</p>
+        </div>
+        <div class="card grow">
+          <p class="muted">Accommodation</p>
+          <p id="budget-hotel" class="budget-number">$0</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="card grow">
+          <p class="muted">Food</p>
+          <p id="budget-food" class="budget-number">$0</p>
+        </div>
+        <div class="card grow">
+          <p class="muted">Activities</p>
+          <p id="budget-activities" class="budget-number">$0</p>
+        </div>
+      </div>
+
+      <div class="budget-field">
+        <p class="label">Planned Budget ($)</p>
+        <input id="budget-input" class="input" type="number" placeholder="e.g. 1500">
+        <p id="budget-error" class="error hidden">Please enter a budget above 0</p>
+      </div>
+
+      <button id="budget-save" class="btn">Set budget and save trip</button>
+
+    </main>
+
+  </div>
+  <script src="js/shared.js"></script>
+  <script src="js/track-budget.js"></script>
+</body>
+</html>
