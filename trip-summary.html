@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Roamly | Trip Summary</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/trip-summary.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="site-header">
+      <a href="my-trips.html" class="header-side">←</a>
+      <h1 class="header-title">Trip Summary</h1>
+      <a href="profile.html" class="header-side">👤</a>
+    </header>
+
+    <main class="page">
+
+      <p id="summary-missing" class="error hidden">Trip not found. <a href="my-trips.html">Back to My Trips</a></p>
+
+      <div id="summary-content" class="summary-content">
+
+        <div id="summary-photo" class="photo photo-emoji summary-photo">📍</div>
+        <div>
+          <h2 id="summary-title" class="section-title">Trip</h2>
+          <p id="summary-details" class="muted">Month · Nights · Travelers</p>
+        </div>
+
+        <div class="row">
+          <p class="label grow">Daily Plan</p>
+          <a id="summary-edit-plan" href="itinerary.html" class="muted">Edit plan ›</a>
+        </div>
+        <div id="summary-plan" class="list-box"></div>
+
+        <p class="label">Costs</p>
+        <div class="list-box">
+          <div class="list-row">
+            <p class="summary-name">Flight Total</p>
+            <p id="summary-flight" class="summary-amount">$0</p>
+          </div>
+          <div class="list-row">
+            <p class="summary-name">Accommodation</p>
+            <p id="summary-hotel" class="summary-amount">$0</p>
+          </div>
+          <div class="list-row">
+            <p class="summary-name">Transportation</p>
+            <p id="summary-transport" class="summary-amount">$0</p>
+          </div>
+          <div class="list-row">
+            <p class="summary-name">Food</p>
+            <p id="summary-food" class="summary-amount">$0</p>
+          </div>
+          <div class="list-row">
+            <p class="summary-name">Activities</p>
+            <p id="summary-activities" class="summary-amount">$0</p>
+          </div>
+          <div class="list-row list-row-last">
+            <p class="summary-name summary-bold">Total</p>
+            <p id="summary-total" class="summary-amount">$0</p>
+          </div>
+        </div>
+
+        <a id="summary-share" href="share-trip.html" class="btn summary-btn">Share Trip</a>
+        <a id="summary-transport-btn" href="transport.html" class="btn-outline summary-btn">Transport</a>
+
+      </div>
+
+    </main>
+
+    <footer class="tab-bar">
+      <a href="index.html">🏠<br>Home</a>
+      <a href="my-trips.html">🧳<br>My Trips</a>
+      <a href="itinerary.html">🗓️<br>Itinerary</a>
+      <a href="profile.html">👤<br>Profile</a>
+    </footer>
+
+  </div>
+  <script src="js/shared.js"></script>
+  <script src="js/trip-summary.js"></script>
+</body>
+</html>

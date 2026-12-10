@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Roamly | Share Trip</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/share-trip.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="site-header">
+      <a id="share-back" href="my-trips.html" class="header-side">←</a>
+      <h1 class="header-title">Share Trip</h1>
+      <a href="profile.html" class="header-side">👤</a>
+    </header>
+
+    <main class="page">
+
+      <p id="share-missing" class="error hidden">Trip not found. <a href="my-trips.html">Back to My Trips</a></p>
+
+      <div id="share-content" class="share-content">
+
+        <p id="share-saved" class="success hidden">✓ Trip saved! You can find it in My Trips.</p>
+
+        <div class="card">
+          <p id="share-title" class="card-title">Trip</p>
+          <p id="share-details" class="muted">Month · Nights</p>
+          <p id="share-travelers" class="muted">Travelers</p>
+        </div>
+
+        <p class="label">Share with friends</p>
+        <div class="row">
+          <input id="share-email" class="input share-input grow" type="email" placeholder="name@email.com">
+          <button id="share-send" class="btn share-small-btn">Send invite</button>
+        </div>
+        <p id="share-email-error" class="error hidden">Invalid email. Please enter an address like name@email.com</p>
+        <p id="share-email-success" class="success hidden">Invite sent!</p>
+
+        <div class="row share-toggle-row">
+          <p class="grow share-text">Include budget</p>
+          <input id="share-include-budget" type="checkbox" checked>
+        </div>
+
+        <p class="label">Or copy link</p>
+        <div class="row">
+          <input id="share-link" class="input share-input grow" type="text" readonly>
+          <button id="share-copy" class="btn-outline share-small-btn">Copy link</button>
+        </div>
+        <p id="share-copied" class="success hidden">Link copied!</p>
+
+        <div id="share-budget" class="list-box">
+          <div class="list-row">
+            <p class="grow share-text">Total</p>
+            <p id="share-total" class="share-amount">$0</p>
+          </div>
+          <div class="list-row list-row-last">
+            <p class="grow share-text">Per person</p>
+            <p id="share-per-person" class="share-amount">$0</p>
+          </div>
+        </div>
+
+        <a href="index.html" class="btn share-done">Done</a>
+
+      </div>
+
+    </main>
+
+    <footer class="tab-bar">
+      <a href="index.html">🏠<br>Home</a>
+      <a href="my-trips.html">🧳<br>My Trips</a>
+      <a href="itinerary.html">🗓️<br>Itinerary</a>
+      <a href="profile.html">👤<br>Profile</a>
+    </footer>
+
+  </div>
+  <script src="js/shared.js"></script>
+  <script src="js/share-trip.js"></script>
+</body>
+</html>
