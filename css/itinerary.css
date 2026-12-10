@@ -1,0 +1,49 @@
+.itin-content {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.itin-small {
+  padding: 8px 12px;
+  background-color: white;
+}
+
+.itin-days {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.itin-day {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 0 12px 14px;
+  border-left: 3px solid #0B6E6E;
+}
+
+.itin-day-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.itin-activity {
+  display: flex;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 2px solid #6F9CA2;
+  border-radius: 10px;
+}
+
+.itin-link-btn {
+  border: none;
+  background-color: white;
+  color: #4A6168;
+  font-size: 13px;
+}
+
+.itin-center {
+  text-align: center;
+}
