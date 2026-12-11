@@ -88,7 +88,7 @@ function distanceKm(lat1, lon1, lat2, lon2) {
     Math.cos(lat1 * toRadians) * Math.cos(lat2 * toRadians) *
     Math.sin(dLon / 2) * Math.sin(dLon / 2);
   const km = 6371 * 2 * Math.asin(Math.sqrt(a));
-  return Math.round(km * 10) / 10;   // one decimal, e.g. 2.7
+  return Math.round(km * 10) / 10;   
 }
 
 

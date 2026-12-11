@@ -21,7 +21,6 @@ if (trips.length === 0) {
   const latest = trips.slice(-2).reverse();
 
   latest.forEach(function (trip) {
-    // Each trip card opens My Trips
     const card = document.createElement("a");
     card.href = "my-trips.html";
     card.classList.add("home-trip");
