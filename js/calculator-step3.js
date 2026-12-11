@@ -122,7 +122,6 @@ confirmBtn.addEventListener("click", function () {
 });
 
 continueBtn.addEventListener("click", function () {
-  // No valid destination: stay here and show the error
   if (validDestination === false) {
     destinationError.classList.remove("hidden");
     return;

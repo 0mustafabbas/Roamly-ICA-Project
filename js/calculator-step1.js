@@ -47,7 +47,6 @@ travelersPlus.addEventListener("click", function () {
 });
 
 travelersMinus.addEventListener("click", function () {
-  // Never go below 0
   if (travelers > 0) {
     travelers = travelers - 1;
   }
